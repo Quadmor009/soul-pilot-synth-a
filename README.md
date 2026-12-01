@@ -1,3 +1,3 @@
-# soul-pilot-synth-a
-Soul B2 synthetic integration test
-Soul B2 pilot ping.
+Soul B2 pilot fixture
+
+phase3c live closure marker
